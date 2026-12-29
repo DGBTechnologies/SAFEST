@@ -7,10 +7,10 @@ docker pull --platform linux/amd64 movesrwth/stormpy:ci
 
 ## Build
 ```
-docker build --platform linux/amd64 -t dgbtechnologies/stormpy-service-api:3.0.0 . --no-cache
+docker build --platform linux/amd64 -t dgbtechnologies/stormpy-service-api:offline . --no-cache
 ```
 
 ## Push
 ```
-docker push dgbtechnologies/stormpy-service-api:3.0.0
+docker push dgbtechnologies/stormpy-service-api:offline
 ```
